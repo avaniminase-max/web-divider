@@ -463,3 +463,20 @@ Start by building the complete homepage. Once finished, explain:
 - Which dependencies were installed.
 - How to run the website locally.
 - What information will be needed before building the remaining pages.
+
+## Run the website
+
+The React homepage lives in `src/` and is built with Vite.
+
+```sh
+npm ci
+npm run dev
+```
+
+Create a production build with `npm run build`.
+
+## Publish
+
+The website is deployed to GitHub Pages by `.github/workflows/deploy.yml` after changes are pushed to `main`. The deployment workflow builds the Vite app, publishes only the generated static files, and uses the least permissions required for the Pages deployment. The site uses the repository's HTTPS Pages URL.
+
+The homepage is the only implemented page. About, Services, Work, and Contact links are prepared for future pages and currently route back to relevant homepage sections.
