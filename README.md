@@ -477,6 +477,6 @@ Create a production build with `npm run build`.
 
 ## Publish
 
-The website is deployed to GitHub Pages by `.github/workflows/deploy.yml` after changes are pushed to `main`. The deployment workflow builds the Vite app, publishes only the generated static files, and uses the least permissions required for the Pages deployment. The site uses the repository's HTTPS Pages URL.
+Enable GitHub Pages once in the repository settings by selecting **Settings → Pages → Build and deployment → Source: GitHub Actions**. After that, `.github/workflows/deploy.yml` builds and deploys the site whenever changes are pushed to `main`. It publishes only the generated static files and uses the least permissions required for deployment. GitHub Pages serves the site over HTTPS.
 
 The homepage is the only implemented page. About, Services, Work, and Contact links are prepared for future pages and currently route back to relevant homepage sections.
